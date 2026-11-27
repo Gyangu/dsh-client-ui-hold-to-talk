@@ -1,7 +1,7 @@
 {
   "name": "dsh-client-ui-hold-to-talk",
   "version": "0.7.0",
-  "description": "Press-and-hold trackpad voice input for the DeepSeek Harness Web GUI, with a flattened composer and a Send/Stop pill",
+  "description": "Press-and-hold voice input for the DeepSeek Harness Web GUI, with a flattened composer and a Send/Stop pill",
   "license": "MIT",
   "author": "Gyangu",
   "repository": {
@@ -15,8 +15,12 @@
   "type": "module",
   "main": "lib/index.js",
   "exports": {
-    ".": { "default": "./lib/index.js" },
-    "./client": { "default": "./lib/client.js" },
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "default": "./lib/client.js"
+    },
     "./locale/*.json": "./locale/*.json",
     "./icon": "./icon.svg",
     "./package.json": "./package.json"
@@ -36,6 +40,7 @@
     "voice-input",
     "dictation",
     "trackpad",
+    "mouse",
     "press-and-hold",
     "composer"
   ],
@@ -43,7 +48,11 @@
     "dsh": ">=0.2.2-rc.1"
   },
   "dsh": {
-    "bundle": { "patch": "./cordis.patch.yml" },
-    "client": { "platform": "web" }
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
   }
 }

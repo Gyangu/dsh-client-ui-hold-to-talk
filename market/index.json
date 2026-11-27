@@ -41,6 +41,7 @@
           "dictation",
           "voice-input",
           "trackpad",
+          "mouse",
           "press-and-hold",
           "composer"
         ]
