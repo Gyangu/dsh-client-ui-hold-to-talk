@@ -11,7 +11,10 @@
   "metadata": {
     "categories": {
       "ui": {
-        "title": { "en": "Interface", "zh": "界面" }
+        "title": {
+          "en": "Interface",
+          "zh": "界面"
+        }
       }
     }
   },
@@ -29,10 +32,18 @@
       "icon": "icon.svg",
       "author": "Gyangu",
       "homepage": "https://github.com/Gyangu/dsh-client-ui-hold-to-talk",
-      "repository": { "url": "https://github.com/Gyangu/dsh-client-ui-hold-to-talk" },
+      "repository": {
+        "url": "https://github.com/Gyangu/dsh-client-ui-hold-to-talk"
+      },
       "metadata": {
         "category": "ui",
-        "keywords": ["dictation", "voice-input", "trackpad", "press-and-hold", "composer"]
+        "keywords": [
+          "dictation",
+          "voice-input",
+          "trackpad",
+          "press-and-hold",
+          "composer"
+        ]
       },
       "versions": [
         {
@@ -41,9 +52,11 @@
           "source": {
             "type": "git",
             "url": "https://github.com/Gyangu/dsh-client-ui-hold-to-talk",
-            "commit": "PENDINGCOMMITSHA0000000000000000000000000"
+            "commit": "a832cfb24d0bb009e0425caf59d6cb36377ac2d0"
           },
-          "engines": { "dsh": ">=0.2.2-rc.1" }
+          "engines": {
+            "dsh": ">=0.2.2-rc.1"
+          }
         }
       ]
     }
