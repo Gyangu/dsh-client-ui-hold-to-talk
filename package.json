@@ -4,6 +4,14 @@
   "description": "WeChat-style composer for the DeepSeek Harness Web GUI: flat input row, green Send pill, and press-and-hold trackpad voice input",
   "license": "MIT",
   "author": "Gyangu",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Gyangu/dsh-client-ui-wechat-composer.git"
+  },
+  "homepage": "https://github.com/Gyangu/dsh-client-ui-wechat-composer#readme",
+  "bugs": {
+    "url": "https://github.com/Gyangu/dsh-client-ui-wechat-composer/issues"
+  },
   "type": "module",
   "main": "lib/index.js",
   "exports": {
