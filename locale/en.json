@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "WeChat-style composer",
+    "description": "Flattens the Web composer into a WeChat-style input row: a borderless editor with a green caret, gray toolbar icons, wider spacing, and a Send pill that is green when the draft can be sent and a dark Stop button while a run is empty. Press and hold the composer (or a question card's free-text input) for 0.4 s to start dictation; release to insert the recognized text at the caret. Requires the voice input bundle (dsh-experimental-voice-input-bundle): with it off, the long-press gesture and the card dictation are unavailable.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,5 @@
+# Mounts the WeChat-style composer plugin (skins the Web composer and adds
+# press-and-hold trackpad voice input). Removing this bundle turns it off.
+- insert:
+    - id: wechat-composer
+      name: 'dsh-client-ui-wechat-composer'
