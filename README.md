@@ -18,10 +18,13 @@ flattened into a borderless input row.
   input plugin, so this plugin records by itself through the same recognition
   service (`remote.speech`). Esc cancels while recording.
 - Flattened composer: no border, no radius, transparent background; the native
-  placeholder yields to a self-drawn hint `长按说话 语音输入`; green caret;
+  placeholder yields to a self-drawn hint `长按说话 语音输入`; themed caret;
   roomier toolbar with gray icons.
-- The send button becomes a `Send` pill — translucent gray when there is nothing
-  to send, green when it can send, dark gray `Stop` while a run is empty.
+- The send button becomes a `Send` pill — dimmed when there is nothing to send,
+  the theme's primary color when it can send, and a contrast `Stop` while a run is
+  empty.
+- **All colors come from DSH theme tokens** (`--dsw-alias-*`): light, dark and
+  third-party themes are followed without extra configuration.
 
 Debug hook: `window.__wc = { version, state, speech(), reload() }`.
 

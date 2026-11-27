@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Hold-to-talk composer",
-    "description": "Press and hold the composer (or a question card's free-text input) for 0.4 s to start dictation; release to insert the recognized text at the caret. The composer is also flattened into a borderless input row with a green caret, wider toolbar spacing, and a Send pill that turns into a dark Stop button while a run is empty. Requires the voice input bundle (dsh-experimental-voice-input-bundle): with it off, both hold-to-talk gestures are unavailable.",
+    "description": "Press and hold the composer (or a question card's free-text input) for 0.4 s to start dictation; release to insert the recognized text at the caret. The composer is also flattened into a borderless input row with a themed caret, wider toolbar spacing, and a Send pill that turns into a Stop button while a run is empty. All colors come from the host theme tokens, so light and dark themes and third-party skins are followed automatically. Requires the voice input bundle (dsh-experimental-voice-input-bundle): with it off, both hold-to-talk gestures are unavailable.",
     "detail": "docs/DETAIL.md"
   }
 }

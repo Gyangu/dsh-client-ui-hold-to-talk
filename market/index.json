@@ -26,8 +26,8 @@
         "zh": "长按说话输入区"
       },
       "description": {
-        "en": "Press and hold the composer to dictate, question cards included, with no model download: it reuses the official voice input bundle. Also flattens the composer and turns Send into a Send/Stop pill.",
-        "zh": "按住输入区（提问卡片也行）说话，松开把文字插入光标处；不下载模型，复用官方语音插件。同时把输入区扁平化，发送按钮变成 Send/Stop 胶囊。"
+        "en": "Press and hold the composer to dictate, question cards included, with no model download: it reuses the official voice input bundle. Also flattens the composer, turns Send into a Send/Stop pill, and follows the host theme colors.",
+        "zh": "按住输入区（提问卡片也行）说话，松开把文字插入光标处；不下载模型，复用官方语音插件。同时把输入区扁平化、发送按钮变成 Send/Stop 胶囊，配色跟随宿主主题。"
       },
       "icon": "icon.svg",
       "author": "Gyangu",
