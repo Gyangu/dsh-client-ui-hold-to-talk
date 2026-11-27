@@ -11,7 +11,10 @@
   "metadata": {
     "categories": {
       "ui": {
-        "title": { "en": "Interface", "zh": "界面" }
+        "title": {
+          "en": "Interface",
+          "zh": "界面"
+        }
       }
     }
   },
@@ -29,10 +32,18 @@
       "icon": "icon.svg",
       "author": "Gyangu",
       "homepage": "https://github.com/Gyangu/dsh-client-ui-wechat-composer",
-      "repository": { "url": "https://github.com/Gyangu/dsh-client-ui-wechat-composer" },
+      "repository": {
+        "url": "https://github.com/Gyangu/dsh-client-ui-wechat-composer"
+      },
       "metadata": {
         "category": "ui",
-        "keywords": ["composer", "wechat", "voice-input", "trackpad", "long-press"]
+        "keywords": [
+          "composer",
+          "wechat",
+          "voice-input",
+          "trackpad",
+          "long-press"
+        ]
       },
       "versions": [
         {
@@ -41,9 +52,11 @@
           "source": {
             "type": "git",
             "url": "https://github.com/Gyangu/dsh-client-ui-wechat-composer",
-            "commit": "4333617fe6c16f817c93e6f800d2d0ef703a2533"
+            "commit": "592f37f7cc4259ddcb15431949efd5dd8120e157"
           },
-          "engines": { "dsh": ">=0.2.2-rc.1" }
+          "engines": {
+            "dsh": ">=0.2.2-rc.1"
+          }
         }
       ]
     }
