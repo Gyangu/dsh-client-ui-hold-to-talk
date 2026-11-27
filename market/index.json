@@ -52,7 +52,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/Gyangu/dsh-client-ui-hold-to-talk",
-            "commit": "a832cfb24d0bb009e0425caf59d6cb36377ac2d0"
+            "commit": "b0b0dc30cfdc9ecad48d30d40e26084fcc1fe668"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.1"
