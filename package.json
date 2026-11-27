@@ -1,16 +1,16 @@
 {
-  "name": "dsh-client-ui-wechat-composer",
+  "name": "dsh-client-ui-hold-to-talk",
   "version": "0.7.0",
-  "description": "WeChat-style composer for the DeepSeek Harness Web GUI: flat input row, green Send pill, and press-and-hold trackpad voice input",
+  "description": "Press-and-hold trackpad voice input for the DeepSeek Harness Web GUI, with a flattened composer and a Send/Stop pill",
   "license": "MIT",
   "author": "Gyangu",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Gyangu/dsh-client-ui-wechat-composer.git"
+    "url": "git+https://github.com/Gyangu/dsh-client-ui-hold-to-talk.git"
   },
-  "homepage": "https://github.com/Gyangu/dsh-client-ui-wechat-composer#readme",
+  "homepage": "https://github.com/Gyangu/dsh-client-ui-hold-to-talk#readme",
   "bugs": {
-    "url": "https://github.com/Gyangu/dsh-client-ui-wechat-composer/issues"
+    "url": "https://github.com/Gyangu/dsh-client-ui-hold-to-talk/issues"
   },
   "type": "module",
   "main": "lib/index.js",
@@ -33,10 +33,11 @@
   "keywords": [
     "dsh-plugin",
     "deepseek-harness",
-    "composer",
-    "wechat",
     "voice-input",
-    "trackpad"
+    "dictation",
+    "trackpad",
+    "press-and-hold",
+    "composer"
   ],
   "engines": {
     "dsh": ">=0.2.2-rc.1"

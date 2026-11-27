@@ -11,52 +11,39 @@
   "metadata": {
     "categories": {
       "ui": {
-        "title": {
-          "en": "Interface",
-          "zh": "界面"
-        }
+        "title": { "en": "Interface", "zh": "界面" }
       }
     }
   },
   "plugins": [
     {
-      "name": "dsh-client-ui-wechat-composer",
+      "name": "dsh-client-ui-hold-to-talk",
       "title": {
-        "en": "WeChat-style composer",
-        "zh": "微信风格输入区"
+        "en": "Hold-to-talk composer",
+        "zh": "长按说话输入区"
       },
       "description": {
-        "en": "Flat WeChat-style composer with a green Send pill, plus press-and-hold trackpad voice input that inserts recognized text at the caret.",
-        "zh": "微信风格输入区：扁平输入框、绿色 Send 胶囊，长按触控板 0.4 秒说话、松开把识别文字插入光标处。"
+        "en": "Press and hold the composer (or a question card input) to dictate, release to insert the recognized text at the caret. Also flattens the composer and turns the send button into a Send/Stop pill.",
+        "zh": "按住输入区（或提问卡片输入框）说话，松开把识别文字插入光标处；同时把输入区扁平化，发送按钮变成 Send/Stop 胶囊。"
       },
       "icon": "icon.svg",
       "author": "Gyangu",
-      "homepage": "https://github.com/Gyangu/dsh-client-ui-wechat-composer",
-      "repository": {
-        "url": "https://github.com/Gyangu/dsh-client-ui-wechat-composer"
-      },
+      "homepage": "https://github.com/Gyangu/dsh-client-ui-hold-to-talk",
+      "repository": { "url": "https://github.com/Gyangu/dsh-client-ui-hold-to-talk" },
       "metadata": {
         "category": "ui",
-        "keywords": [
-          "composer",
-          "wechat",
-          "voice-input",
-          "trackpad",
-          "long-press"
-        ]
+        "keywords": ["dictation", "voice-input", "trackpad", "press-and-hold", "composer"]
       },
       "versions": [
         {
           "version": "0.7.0",
-          "publishTimestamp": 1795768302,
+          "publishTimestamp": 1795769466,
           "source": {
             "type": "git",
-            "url": "https://github.com/Gyangu/dsh-client-ui-wechat-composer",
-            "commit": "592f37f7cc4259ddcb15431949efd5dd8120e157"
+            "url": "https://github.com/Gyangu/dsh-client-ui-hold-to-talk",
+            "commit": "PENDINGCOMMITSHA0000000000000000000000000"
           },
-          "engines": {
-            "dsh": ">=0.2.2-rc.1"
-          }
+          "engines": { "dsh": ">=0.2.2-rc.1" }
         }
       ]
     }
