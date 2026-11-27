@@ -1,0 +1,51 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Gyangu's DSH plugins",
+    "zh": "Gyangu 的 DSH 插件"
+  },
+  "description": {
+    "en": "Plugins for the DeepSeek Harness Web GUI.",
+    "zh": "DeepSeek Harness Web 界面的插件。"
+  },
+  "metadata": {
+    "categories": {
+      "ui": {
+        "title": { "en": "Interface", "zh": "界面" }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-client-ui-wechat-composer",
+      "title": {
+        "en": "WeChat-style composer",
+        "zh": "微信风格输入区"
+      },
+      "description": {
+        "en": "Flat WeChat-style composer with a green Send pill, plus press-and-hold trackpad voice input that inserts recognized text at the caret.",
+        "zh": "微信风格输入区：扁平输入框、绿色 Send 胶囊，长按触控板 0.4 秒说话、松开把识别文字插入光标处。"
+      },
+      "icon": "icon.svg",
+      "author": "Gyangu",
+      "homepage": "https://github.com/Gyangu/dsh-client-ui-wechat-composer",
+      "repository": { "url": "https://github.com/Gyangu/dsh-client-ui-wechat-composer" },
+      "metadata": {
+        "category": "ui",
+        "keywords": ["composer", "wechat", "voice-input", "trackpad", "long-press"]
+      },
+      "versions": [
+        {
+          "version": "0.7.0",
+          "publishTimestamp": 1795768302,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Gyangu/dsh-client-ui-wechat-composer",
+            "commit": "4333617fe6c16f817c93e6f800d2d0ef703a2533"
+          },
+          "engines": { "dsh": ">=0.2.2-rc.1" }
+        }
+      ]
+    }
+  ]
+}
